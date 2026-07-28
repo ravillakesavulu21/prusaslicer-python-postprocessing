@@ -1,0 +1,19 @@
+sample_planar.gcode
+
+; Sample Planar G-code
+; Constant Z-height extrusion
+
+G21 ; Set units to millimeters
+G90 ; Absolute positioning
+M82 ; Absolute extrusion mode
+
+G1 Z0.20 F1200
+G1 X20.00 Y20.00 F3000
+G1 X40.00 Y20.00 E0.5000
+G1 X40.00 Y40.00 E1.0000
+G1 X20.00 Y40.00 E1.5000
+G1 X20.00 Y20.00 E2.0000
+
+M104 S0
+M140 S0
+M84
